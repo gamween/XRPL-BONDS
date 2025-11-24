@@ -17,13 +17,11 @@ Building a full-stack financial application with XRPL integration presented seve
 - **2FA Integration**: Building a robust two-factor authentication system with email verification codes
 - **Mobile UX**: Creating an intuitive React Native interface that abstracts blockchain complexity for end users
 
-## Links
-
-**GitHub Repositories:**
+## Links to the GitHub Repositories:
 - Frontend App: https://github.com/gamween/XRPL-BONDS.git
 - Backend Server: https://github.com/gamween/XRPL-SERVER.git
 
-**Video Presentation:**
+## Video Presentation:
 https://youtu.be/mkhUJ91OVEI
 
 ## What is XRPL-BONDS's unique value proposition?
@@ -129,7 +127,3 @@ No paid acquisition needed—cost savings of 90%+ on issuance fees drive organic
 - Single codebase for iOS + Android
 - Expo simplifies deployment and OTA updates
 - Native feel with JavaScript familiarity
-
----
-
-*XRPL-BONDS: Making bond markets accessible, transparent, and instant—one transaction at a time.*
