@@ -18,7 +18,7 @@ Building a full-stack financial application with XRPL integration presented seve
 - **Mobile UX**: Creating an intuitive React Native interface that abstracts blockchain complexity for end users
 
 ## Links to the GitHub Repositories:
-- Frontend App: https://github.com/gamween/XRPL-BONDS.git
+- Frontend App (this repo): https://github.com/gamween/XRPL-BONDS.git
 - Backend Server: https://github.com/gamween/XRPL-SERVER.git
 
 ## Video Presentation:
